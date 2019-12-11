@@ -1,0 +1,8 @@
+{
+    "recommendations": [
+        // Lets try to reduce how many spelling mistakes there are
+        // in the Wikis. The settings.json has custom words used in this
+        // repo when you have this spellchecker installed
+        "streetsidesoftware.code-spell-checker"
+    ]
+}
