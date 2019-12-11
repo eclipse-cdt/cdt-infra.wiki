@@ -28,4 +28,4 @@ All the projects share a lot of common infrastructure. This infrastructure is ma
 
 # Release procedures
 
-Individual releases (starting in Dec 2019) are recorded as "Endgame" bugs in the cdt-infra repo with [endgame tag](https://github.com/eclipse-cdt/cdt-infra/labels/endgame). New release end game bugs should start by deriving from the previous one.
+Individual releases (starting in Dec 2019) are recorded as "Endgame" bugs in the cdt-infra repo with [endgame tag](https://github.com/eclipse-cdt/cdt-infra/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Aendgame). New release end game bugs should start by deriving from the previous one.
