@@ -9,7 +9,9 @@ The Eclipse CDT is made up of numerous parts, the traditional Eclipse IDE CDT pl
 
 The project's sources, Jenkins/CI locations, and primary release download locations are:
 
-- Eclipse IDE CDT plug-ins: [Git Repo](https://git.eclipse.org/c/cdt/org.eclipse.cdt.git/), [GitHub Mirror](https://github.com/eclipse-cdt/cdt), [Gerrit](https://git.eclipse.org/r/#/admin/projects/cdt/org.eclipse.cdt), [CI](https://ci.eclipse.org/cdt/view/Main/), [Jenkinsfiles](https://github.com/eclipse-cdt/cdt-infra/tree/master/jenkins/pipelines/cdt), [Downloads](https://download.eclipse.org/tools/cdt/releases/), [Wiki](https://wiki.eclipse.org/CDT)
+- Eclipse IDE CDT plug-ins: 
+  - [Contributing, getting started and build instructions](https://git.eclipse.org/c/cdt/org.eclipse.cdt.git/tree/CONTRIBUTING.md)
+  - [Git Repo](https://git.eclipse.org/c/cdt/org.eclipse.cdt.git/), [GitHub Mirror](https://github.com/eclipse-cdt/cdt), [Gerrit](https://git.eclipse.org/r/#/admin/projects/cdt/org.eclipse.cdt), [CI](https://ci.eclipse.org/cdt/view/Main/), [Jenkinsfiles](https://github.com/eclipse-cdt/cdt-infra/tree/master/jenkins/pipelines/cdt), [Downloads](https://download.eclipse.org/tools/cdt/releases/), [Wiki](https://wiki.eclipse.org/CDT)
 - cdt-gdb-adapter: [GitHub Repo](https://github.com/eclipse-cdt/cdt-gdb-adapter), [CI](https://ci.eclipse.org/cdt/view/npm%20builds/), [Jenkinsfiles](https://github.com/eclipse-cdt/cdt-infra/tree/master/jenkins/pipelines/cdt/npm-builds), [npmjs Downloads](https://www.npmjs.com/package/cdt-gdb-adapter)
 - cdt-gdb-vscode: [GitHub Repo](https://github.com/eclipse-cdt/cdt-gdb-vscode), [CI](https://ci.eclipse.org/cdt/view/npm%20builds/), [Jenkinsfiles](https://github.com/eclipse-cdt/cdt-infra/tree/master/jenkins/pipelines/cdt/npm-builds)
 - cdt-vscode: [GitHub Repo](https://github.com/eclipse-cdt/cdt-vscode), [CI](https://ci.eclipse.org/cdt/view/npm%20builds/), [Jenkinsfiles](https://github.com/eclipse-cdt/cdt-infra/tree/master/jenkins/pipelines/cdt/npm-builds)
